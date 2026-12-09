@@ -5,6 +5,7 @@ A consolidated repository for my personal assistant skills.
 ## Included Skills
 
 - **[gh-report](./skills/gh-report/SKILL.md)**: GitHub daily report skills — turns commits and PRs into casual daily check-ins.
+- **[pantheon](./skills/pantheon/SKILL.md)**: Pantheon orchestration skill — calls a fixed set of outside agents for second opinions and structured code reviews.
 - **[railway-serverless](./skills/railway-serverless/SKILL.md)**: Railway serverless conventions for scale-to-0, absorbing cold starts, connection pooling, and idle timeouts.
 - **[reference-driven-frontend](./skills/reference-driven-frontend/SKILL.md)**: Reference-driven frontend craft — research functional and visual references, synthesize design tokens, build complete UI flows, and verify quality.
 - **[scenage](./skills/scenage/SKILL.md)**: Media organization skill — arranges movie and TV show downloads, matches subtitles, and finds missing episodes.

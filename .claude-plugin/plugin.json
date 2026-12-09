@@ -10,6 +10,7 @@
   "license": "MIT",
   "skills": [
     "./skills/gh-report",
+    "./skills/pantheon",
     "./skills/railway-serverless",
     "./skills/reference-driven-frontend",
     "./skills/scenage",
